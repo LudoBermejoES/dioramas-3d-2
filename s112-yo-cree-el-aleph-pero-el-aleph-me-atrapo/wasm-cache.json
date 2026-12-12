@@ -1,0 +1,122 @@
+[
+ {
+  "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.js",
+  "size": 278089,
+  "sha1": "34c308f0d208258939d2147679a70aa6e394db72",
+  "br": 55260
+ },
+ {
+  "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.wasm",
+  "size": 137524036,
+  "sha1": "d5844b4c6f22822b9b90b35513928a20a95cae4d",
+  "br": 0,
+  "code": "212863f21f30187ce89ed60bfb3187a3e5c670e6",
+  "parts": [
+   {
+    "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.wasm.0",
+    "sha1": "93a831deea2037ddb66719212948df7f4578fd5c"
+   },
+   {
+    "url": "Dioramas/Binaries/Wasm/Dioramas-Wasm-Shipping.wasm.1",
+    "sha1": "7e101862b277f6cc2ea00a35f418d0a00d17ef12"
+   }
+  ]
+ },
+ {
+  "url": "Dioramas/Content/Paks/Dioramas-Wasm.pak",
+  "size": 9233248,
+  "sha1": "2a208284aacad969474553ef9641718afa51aabb",
+  "br": 0
+ },
+ {
+  "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas",
+  "size": 254314224,
+  "sha1": "ce322d80e88a8890651202b94c6c9599f6a9361a",
+  "br": 0,
+  "parts": [
+   {
+    "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas.0",
+    "sha1": "249f4dbb9a7ce56283dc7eb643907108800a4b8e"
+   },
+   {
+    "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas.1",
+    "sha1": "26dbed86ad8038755ce3767c797776fda1b5e553"
+   },
+   {
+    "url": "Dioramas/Content/Paks/Dioramas-Wasm.ucas.2",
+    "sha1": "68f5914ae62ab6a38950df27cc81afb8bd6f0ce7"
+   }
+  ]
+ },
+ {
+  "url": "Dioramas/Content/Paks/Dioramas-Wasm.utoc",
+  "size": 391208,
+  "sha1": "a9dcfe267f74c749c512d24c0084f834b70f04ff",
+  "br": 188481
+ },
+ {
+  "url": "Dioramas/Content/Paks/global.ucas",
+  "size": 16,
+  "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff",
+  "br": 0
+ },
+ {
+  "url": "Dioramas/Content/Paks/global.utoc",
+  "size": 206,
+  "sha1": "feefe947075479c18ecefc4229e5e36a5e043313",
+  "br": 0
+ },
+ {
+  "url": "Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1-s109-es-tan-seguro-entrar-como-vivir.jsonl",
+  "size": 142067,
+  "sha1": "5e53d30d0a501ce3c1ed08719ac795e3f26bc579",
+  "br": 5391,
+  "tier": "forward"
+ },
+ {
+  "url": "Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1-s110-es-tan-perfecto-que-esta-paralizado.jsonl",
+  "size": 127138,
+  "sha1": "666d212348d840d83300582f07c1be4a296c5143",
+  "br": 5701,
+  "tier": "forward"
+ },
+ {
+  "url": "Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1-s111-llevo-muchos-anos-solo.jsonl",
+  "size": 119406,
+  "sha1": "c84931567d006c0acac7080031bae8f3d3103e18",
+  "br": 4995,
+  "tier": "forward"
+ },
+ {
+  "url": "Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1-s112-yo-cree-el-aleph-pero-el-aleph-me-atrapo.jsonl",
+  "size": 180919,
+  "sha1": "d17aa338b63d5d678eacf0f9db9cabd445dbe64f",
+  "br": 6449,
+  "tier": "forward"
+ },
+ {
+  "url": "Dioramas/Content/PipelinePrewarm-SF_WEBGPU_ES3_1.jsonl",
+  "size": 244728,
+  "sha1": "be2e7e4583e7d3668b563c897790525afcb55b0f",
+  "br": 8168,
+  "tier": "forward"
+ },
+ {
+  "url": "Engine/Config/StagedBuild_Dioramas.ini",
+  "size": 3,
+  "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471",
+  "br": 0
+ },
+ {
+  "url": "Engine/Content/Renderer/TessellationTable.bin",
+  "size": 259568,
+  "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72",
+  "br": 100032
+ },
+ {
+  "url": "shell/intro.js",
+  "size": 2389,
+  "sha1": "20ee53217d4c82a41650db6a5cd9b517a45661a7",
+  "br": 966
+ }
+]
